@@ -12,8 +12,8 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    
     <style>
 
         /* =========================================
@@ -22,7 +22,7 @@
 
         :root {
             --cream: #FFFCF0;
-            --navy: #06284A;
+            --navy: #214b74;
             --burgundy: #5E0732;
             --coral: #FF8787;
             --peach: #FFE3C7;
@@ -42,7 +42,7 @@
         }
 
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Alice', serif;
             background-color: var(--cream);
             color: var(--navy);
             line-height: 1.6;
@@ -70,7 +70,7 @@
             padding-left: 1rem;
             margin-bottom: 1.5rem;
             font-weight: 700;
-            color: var(--navy);
+            color: var(--burgundy);
         }
 
 
@@ -148,10 +148,10 @@
         ========================================= */
 
         #main-nav {
-            background-color: var(--cream);
+            background-color: var(--burgundy);
+            font-family: 'JetBrains Mono', serif;
             z-index: 50;
         }
-
 
         /* =========================================
            INDIVIDUAL CARDS: PEACH
@@ -194,12 +194,12 @@
 
 
         /* =========================================
-           LARGE SECTIONS / BANNERS: BURGUNDY
+           LARGE SECTIONS 
         ========================================= */
 
         .banner-bg {
-            background-color: var(--burgundy);
-            color: var(--cream);
+            background-color: var(--coral);
+            color: var(--navy);
         }
 
         /* Cream text throughout burgundy sections */
@@ -213,30 +213,16 @@
         .banner-bg .text-gray-100,
         .banner-bg .text-gray-200,
         .banner-bg .text-gray-300 {
-            color: var(--cream) !important;
+            color: var(--navy) !important;
         }
-
-        /* Burgundy hover */
-        .banner-bg:hover {
-            background-color: var(--burgundy-hover);
-        }
-
-        /* Preserve the darker burgundy on hover */
-        .banner-bg:hover h3,
-        .banner-bg:hover p,
-        .banner-bg:hover li,
-        .banner-bg:hover span {
-            color: var(--cream) !important;
-        }
-
 
         /* =========================================
            CONTACT ICON BUTTONS
         ========================================= */
 
         .icon-button {
-            background-color: var(--navy);
-            color: var(--coral);
+            background-color: var(--coral);
+            color: var(--cream);
             transition: all 0.3s ease;
         }
 
@@ -251,8 +237,8 @@
         ========================================= */
 
         .cert-button {
-            background-color: var(--coral);
-            color: var(--navy) !important;
+            background-color: var(--burgundy);
+            color: var(--cream) !important;
             text-decoration: none;
             display: inline-flex;
             align-items: center;
@@ -279,7 +265,7 @@
         }
 
         footer {
-            color: var(--navy);
+            color: var(--burgundy);
         }
 
 
@@ -405,6 +391,24 @@
                     </svg>
                 </a>
 
+                <!-- LinkedIn -->
+                <a href="https://www.linkedin.com/in/stephanie-jat/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   title="LinkedIn"
+                   aria-label="LinkedIn"
+                   class="icon-button p-3 rounded-full shadow-md transform hover:scale-105">
+                
+                    <svg class="w-6 h-6"
+                         fill="currentColor"
+                         viewBox="0 0 24 24"
+                         aria-hidden="true">
+                
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 110-4.125 2.062 2.062 0 010 4.125zM7.119 20.452H3.554V9h3.565v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                    </svg>
+                
+                </a>
+
 
                 <!-- Telephone -->
 
@@ -443,7 +447,7 @@
             </h2>
 
             <p class="text-lg text-navy">
-                I'm a Machine Learning MSc at UCL. Areas of interest: statistically principled learning + evaluation, uncertainty quantification, OOD generalisation, RL as optimal control.
+                I've just completed the Machine Learning MSc at UCL. Areas of interest: inductive biases, statistically principled learning + evaluation, uncertainty quantification, OOD generalisation, RL as optimal control.
             </p>
 
         </section>
@@ -466,7 +470,7 @@
                 <li class="p-4 card-bg rounded-lg shadow-sm">
 
                     <p class="font-semibold">
-                        MSc Dissertation | WIP:
+                        MSc Dissertation | Distinction:
                     </p>
 
                     <p class="italic">
@@ -492,6 +496,25 @@
                         </li>
 
                     </ul>
+
+                </li>
+
+                <li class="p-4 card-bg rounded-lg shadow-sm">
+
+                    <p class="font-semibold">
+                        L4DC 2027 Under Review:
+                    </p>
+
+                    <p class="italic">
+                        `All that glisters': A Hierarchical Framework for Koopman Kernel Selection in Dynamical Systems.
+                    </p>
+
+                    <p class="text-sm">
+
+                        TL;DR: Reliable Koopman kernel selection requires both eigenpair verification and representation-level assessments, especially if geometry is ill-conditioned.
+
+
+                    </p>
 
                 </li>
 
@@ -858,19 +881,19 @@
             <div class="flex flex-wrap gap-2">
 
                 <span class="px-3 py-1 text-sm font-medium rounded-full card-bg">
-                    Python, C, Shell
+                    Python, C++, Shell
                 </span>
 
                 <span class="px-3 py-1 text-sm font-medium rounded-full card-bg">
-                    Natural Language Processing
+                    Natural Language Processing, Reinforcement Learning, Deep Learning
                 </span>
 
                 <span class="px-3 py-1 text-sm font-medium rounded-full card-bg">
-                    Machine Learning
+                    Machine Learning, Federated Learning, Conformal Prediction
                 </span>
 
                 <span class="px-3 py-1 text-sm font-medium rounded-full card-bg">
-                    ROS, spaCy, hud, MatLab, kooplearn, Linux
+                    pytest, torch, jax, mamba, conda
                 </span>
 
                 <span class="px-3 py-1 text-sm font-medium rounded-full card-bg">
@@ -878,7 +901,7 @@
                 </span>
 
                 <span class="px-3 py-1 text-sm font-medium rounded-full card-bg">
-                    HTML, CSS, JavaScript, Django
+                    ROS, spaCy, hud, MatLab, kooplearn, Linux
                 </span>
 
                 <span class="px-3 py-1 text-sm font-medium rounded-full card-bg">
